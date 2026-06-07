@@ -1,0 +1,16 @@
+# Dependências
+node_modules/
+
+# Lock file
+package-lock.json
+
+# Logs do WebdriverIO
+logs/
+*.log
+
+# Relatórios de teste
+allure-results/
+allure-report/
+
+# Variáveis de ambiente
+.env
